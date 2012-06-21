@@ -23,3 +23,8 @@ because both MIUI and CM based on Crespo (Google Nexus S / Samsung device)
  - framework/semc_audioeffectif.jar
  - lib/soundfx/libxloudwrapper.so
  - vendor/etc/audio_effects.conf (same files as the one in /etc)
+
+
+# Add smali code for special reboot menu:
+
+http://www.mediafire.com/?ajdve1aflayaupz
