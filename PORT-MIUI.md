@@ -1,7 +1,11 @@
 # SMALI changes for GSM/DATA:
+
 */system/framework/framework.jar/smali/com/android/internal/telephony/PhoneFactory.smali
+
 */system/framework/framework.jar/smali/com/android/internal/telephony/RIL***.smali
+
 */system/framework/framework.jar/smali/com/android/internal/telephony/SamsungRIL***.smali
+
 */system/framework/framework.jar/smali/com/android/internal/telephony/SemcRIL***.smali
 
 Taken from old FXP111
