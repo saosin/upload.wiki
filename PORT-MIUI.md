@@ -32,7 +32,7 @@ http://www.mediafire.com/?ajdve1aflayaupz
 
 
 # other smali changes
-
+<pre>
 1.
 Download CM9 build 4 and baksmali framework.jar and service.jar
 2.
@@ -97,3 +97,4 @@ set_perm(0, 0, 0755, "/system/lib/liblbesec.so");
 change values from build.prop
 11.
 Down!
+</pre>
