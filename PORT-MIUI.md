@@ -99,8 +99,8 @@ change values from build.prop
 Down!
 </pre>
 
-semc xperia arc lt15i smli changes :
-
+# semc xperia arc lt15i smli changes :
+<pre>
 C:\home\smali\framework_thrisatria\android\content\res\PackageRedirectionMap$1.smali
 C:\home\smali\framework_thrisatria\android\content\res\PackageRedirectionMap.smali
 
@@ -120,3 +120,4 @@ C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL$1.smal
 C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL$IccHandler.smali
 C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL.smali
 
+</pre>
