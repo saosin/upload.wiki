@@ -98,3 +98,25 @@ change values from build.prop
 11.
 Down!
 </pre>
+
+semc xperia arc lt15i smli changes :
+
+C:\home\smali\framework_thrisatria\android\content\res\PackageRedirectionMap$1.smali
+C:\home\smali\framework_thrisatria\android\content\res\PackageRedirectionMap.smali
+
+
+C:\home\smali\framework_thrisatria\android\hardware\Camera$CameraDataCallback.smali
+C:\home\smali\framework_thrisatria\android\hardware\Camera$CameraMetaDataCallback.smali
+C:\home\smali\framework_thrisatria\android\hardware\Camera$Coordinate.smali
+
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungHCRIL.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungQualcommUiccRIL.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungRIL$1.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungRIL$ConnectivityHandler$ConnectivityBroadcastReceiver.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungRIL$ConnectivityHandler.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungRIL$SamsungDriverCall.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SamsungRIL.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL$1.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL$IccHandler.smali
+C:\home\smali\framework_thrisatria\com\android\internal\telephony\SemcRIL.smali
+
