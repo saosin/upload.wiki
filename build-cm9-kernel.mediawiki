@@ -1,10 +1,10 @@
-# How to get the sources :
+=How to get the sources :=
 Setup Android Build Environment (http://source.android.com)
 
 Code:
 
-`mkdir ~/cm9`> 
-`cd ~/cm9`>
+`mkdir ~/cm9`<br>
+`cd ~/cm9`
 `repo init -u git://github.com/CyanogenMod/android.git -b ics`>
 
 (Type in your name and email address when asked)
