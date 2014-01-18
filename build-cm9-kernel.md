@@ -3,15 +3,15 @@ Setup Android Build Environment (http://source.android.com)
 
 Code:
 
-`mkdir ~/cm9`
-`cd ~/cm9`
-`repo init -u git://github.com/CyanogenMod/android.git -b ics`
+`mkdir ~/cm9`> 
+`cd ~/cm9`>
+`repo init -u git://github.com/CyanogenMod/android.git -b ics`>
 
 (Type in your name and email address when asked)
 Code:
-`
-`repo sync`
-`
+
+`repo sync`>
+
 (^^This'll take a while, as ~7GB of sources are downloaded initially)
 
 How to build :
