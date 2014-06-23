@@ -1,3 +1,4 @@
+<pre>
 Performance Data
 
 When a host or service check is executed plugins should provide so-called performance data. Next to that additional check performance data can be fetched using Icinga 2 runtime macros such as the check latency or the current service state (or additional custom attributes).
@@ -114,3 +115,4 @@ Example for MySQL:
 +---------------------+
 
 Example for PostgreSQL:
+</pre>
