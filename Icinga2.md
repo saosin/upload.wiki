@@ -19,20 +19,24 @@ We need to point to the directory where Icinga2 stores the perfdata files.
 
 `# vim /etc/pnp4nagios/npcd.cfg`
 
-`#perfdata_spool_dir = /var/spool/pnp4nagios/npcd/
+`
+<pre>
+#perfdata_spool_dir = /var/spool/pnp4nagios/npcd/
 perfdata_spool_dir = /var/spool/icinga2/perfdata
+</pre>
 `
  
 
 We can now enable and start the npcd daemon.
 `
+<pre>
 # vim /etc/default/npcd
 Run="yes"
 
 # /etc/init.d/npcd start
-`
+
 Apache Config
-`
+
 # vim /etc/apache2/conf.d/pnp4nagios.conf
 
         AuthName "Icinga Access"
@@ -40,4 +44,5 @@ Apache Config
         AuthUserFile /etc/icinga2/classicui/htpasswd.users
 
 # /etc/init.d/apache2 reload 
+</pre>
 `
