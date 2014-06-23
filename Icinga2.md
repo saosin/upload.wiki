@@ -19,12 +19,12 @@ We need to point to the directory where Icinga2 stores the perfdata files.
 
 `# vim /etc/pnp4nagios/npcd.cfg`
 
-`
+
 <pre>
 #perfdata_spool_dir = /var/spool/pnp4nagios/npcd/
 perfdata_spool_dir = /var/spool/icinga2/perfdata
 </pre>
-`
+
  
 
 We can now enable and start the npcd daemon.
