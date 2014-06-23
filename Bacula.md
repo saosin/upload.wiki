@@ -25,3 +25,6 @@ for vol in $list; do
 done | bconsole
 </pre>
 `
+
+# samba user password
+`pdbedit -P "maximum password age" -C -1`
