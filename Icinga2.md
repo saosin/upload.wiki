@@ -46,3 +46,4 @@ Apache Config
 # /etc/init.d/apache2 reload 
 </pre>
 `
+[icinga2pnp4nagios](https://wiki.icinga.org/display/howtos/Setting+up+PNP+with+Icinga2+on+Debian)
