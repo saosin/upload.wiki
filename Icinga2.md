@@ -9,6 +9,59 @@ Gitlinks:
 * https://github.com/Icinga/icinga-web
 * https://github.com/Icinga/icinga-reports
 * https://github.com/Icinga/icinga2-migration
+## Icinga 2
+
+Configuring DB IDO MySQL
+
+Setting up the MySQL database
+
+First of all you have to install the icinga2-ido-mysql package using your distribution's package manager. Once you have done that you can proceed with setting up a MySQL database for Icinga 2:
+`
+<pre>
+# mysql -u root -p
+
+mysql>  CREATE DATABASE icinga;
+
+mysql>  GRANT SELECT, INSERT, UPDATE, DELETE, DROP, CREATE VIEW, INDEX, EXECUTE ON icinga.* TO 'icinga'@'localhost' IDENTIFIED BY 'icinga';
+
+mysql> quit
+</pre>
+`
+After creating the database you can import the Icinga 2 IDO schema using the following command:
+
+`# mysql -u root -p icinga < /usr/share/doc/icinga2-ido-mysql-*/schema/mysql.sql`
+
+The schema file location differs by the distribution used:
+Distribution 	Schema Files
+RHEL 	/usr/share/doc/icinga2-ido-mysql-*/schema (* means package version).
+SUSE 	/usr/share/doc/packages/icinga2-ido-mysql/schema
+Debian/Ubuntu 	/usr/share/icinga2-ido-mysql/schema
+
+Upgrading the MySQL database
+
+Check the schema/upgrade directory for an incremental schema upgrade file. If there isn't an upgrade file available there's nothing to do.
+
+Apply all database schema upgrade files incrementially.
+
+`# mysql -u root -p icinga < /usr/share/doc/icinga2-ido-mysql-*/schema/upgrade/<version>.sql`
+
+The Icinga 2 DB IDO module will check for the required database schema version on startup and generate an error message if not satisfied.
+
+Installing the IDO MySQL module
+
+The package provides a new configuration file that is installed in /etc/icinga2/features-available/ido-mysql.conf. You will need to update the database credentials in this file.
+
+You can enable the ido-mysql feature configuration file using icinga2-enable-feature:
+
+`# icinga2-enable-feature ido-mysql`
+
+Module 'ido-mysql' was enabled.
+Make sure to restart Icinga 2 for these changes to take effect.
+
+After enabling the ido-mysql feature you have to restart Icinga 2:
+
+`# /etc/init.d/icinga2 restart`
+
 
 
 ## Icinga 2 PNP
