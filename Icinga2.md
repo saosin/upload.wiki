@@ -1,3 +1,16 @@
+Gitlinks:
+
+* https://github.com/NETWAYS/lconf-web
+* https://github.com/NETWAYS/lconf
+* https://github.com/NETWAYS/lconf-icinga-module
+* https://github.com/NETWAYS/ingraph
+* https://github.com/Icinga/icingaweb2
+* https://github.com/Icinga/icinga2
+* https://github.com/Icinga/icinga-web
+* https://github.com/Icinga/icinga-reports
+* https://github.com/Icinga/icinga2-migration
+
+
 ## Icinga 2 PNP
 
 install pnp4nagios rrdcached
