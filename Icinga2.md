@@ -12,6 +12,22 @@ Gitlinks:
 
 
 # Icinga 2
+<pre>
+/etc/icinga2 	Contains Icinga 2 configuration files.
+/etc/init.d/icinga2 	The Icinga 2 init script.
+/usr/bin/icinga2-* 	Migration and certificate build scripts.
+/usr/sbin/icinga2* 	The Icinga 2 binary and feature enable/disable scripts.
+/usr/share/doc/icinga2 	Documentation files that come with Icinga 2.
+/usr/share/icinga2/include 	The Icinga Template Library and plugin command configuration.
+/var/run/icinga2 	PID file.
+/var/run/icinga2/cmd 	Command pipe and Livestatus socket.
+/var/cache/icinga2 	status.dat/objects.cache.
+/var/spool/icinga2 	Used for performance data spool files.
+/var/lib/icinga2 	Icinga 2 state file, cluster feature replay log and configuration files.
+/var/log/icinga2 	Log file location and compat/ directory for the CompatLogger feature.
+</pre>
+
+
 ## Installation Icinga 2
 
 Configuring DB IDO MySQL
