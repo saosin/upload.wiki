@@ -9,7 +9,8 @@ Gitlinks:
 * https://github.com/Icinga/icinga-web
 * https://github.com/Icinga/icinga-reports
 * https://github.com/Icinga/icinga2-migration
-## Icinga 2
+# Icinga 2
+## Installation Icinga 2
 
 Configuring DB IDO MySQL
 
@@ -32,10 +33,9 @@ After creating the database you can import the Icinga 2 IDO schema using the fol
 `# mysql -u root -p icinga < /usr/share/doc/icinga2-ido-mysql-*/schema/mysql.sql`
 
 The schema file location differs by the distribution used:
-Distribution 	Schema Files
-RHEL 	/usr/share/doc/icinga2-ido-mysql-*/schema (* means package version).
-SUSE 	/usr/share/doc/packages/icinga2-ido-mysql/schema
-Debian/Ubuntu 	/usr/share/icinga2-ido-mysql/schema
+* RHEL 	/usr/share/doc/icinga2-ido-mysql-*/schema (* means package version).
+* SUSE 	/usr/share/doc/packages/icinga2-ido-mysql/schema
+* Debian/Ubuntu 	/usr/share/icinga2-ido-mysql/schema
 
 Upgrading the MySQL database
 
@@ -56,6 +56,7 @@ You can enable the ido-mysql feature configuration file using icinga2-enable-fea
 `# icinga2-enable-feature ido-mysql`
 
 Module 'ido-mysql' was enabled.
+
 Make sure to restart Icinga 2 for these changes to take effect.
 
 After enabling the ido-mysql feature you have to restart Icinga 2:
