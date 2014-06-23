@@ -1,7 +1,7 @@
 # update.sh
 
-***
-
+`
+<pre>
 #!/bin/sh
 #
 # Update all volumes from defined POOL from CATALOG
@@ -23,3 +23,5 @@ for vol in $list; do
   echo "purge volume=$vol pool=DailyINC"
 #  echo "update volume=$vol pool=DailyINC actiononpurge=Truncate"
 done | bconsole
+</pre>
+`
