@@ -10,6 +10,9 @@ Gitlinks:
 * https://github.com/Icinga/icinga-reports
 * https://github.com/Icinga/icinga2-migration
 
+HowTos
+
+* http://mbrownnyc.wordpress.com/technology-solutions/reliability-monitoring-solution/implement-icinga-on-centos6-with-selinux/
 
 # Icinga 2
 <pre>
