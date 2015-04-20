@@ -1,5 +1,5 @@
 <pre>
-Steps:
+Installation Steps:
     sudo yum update
     sudo yum groupinstall "Development tools"
     sudo yum install kernel-devel
@@ -9,7 +9,7 @@ Steps:
 
 
 <pre>
-workaround kernel problems
+Workaround Kernel Problems
     $ curl http://pastie.org/pastes/9934018/download -o /tmp/vmnet-3.19.patch
     $ cd /usr/lib/vmware/modules/source
     # tar -xf vmnet.tar
