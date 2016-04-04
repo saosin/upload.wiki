@@ -2,7 +2,7 @@
 
 **CLI Command:** 
 
-`ffmpeg -i ******.mkv -f avi -vcodec libxvid -b:v 4000k -acodec libmp3lame -b:a 192k -map 0:v:0 -map 0:1 ******.avi`
+`ffmpeg -i **.mkv -f avi -vcodec libxvid -b:v 4000k -acodec libmp3lame -b:a 192k -map 0:v:0 -map 0:1 **.avi`
 
 
 **Info**
